@@ -11,14 +11,36 @@ form {
 }
 
 button {
-    justify-self: center;
-    align-self: center;
+  justify-self: center;
+  align-self: center;
 }
 
 fieldset {
-    border: none;
+  border: none;
 }
 
+/* input:focus:invalid,
 input:invalid {
-    border: 1px solid red;
+  outline: none;
+  border: 1px solid red;
+} */
+
+/* input:focus:valid,
+input:valid {
+  outline: none;
+  border: 1px solid green;
+} */
+
+input {
+  outline: none;
+  border: 1px solid green;
+}
+
+p {
+  background-color: pink;
+}
+
+input.invalid {
+  outline: none;
+  border: 1px solid red;
 }

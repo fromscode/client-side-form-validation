@@ -17,6 +17,7 @@
           type="email"
           name="email"
           id="email"
+          class="invalid"
           placeholder="yours@example.com"
           required
         />
@@ -26,7 +27,7 @@
       <fieldset class="addr">
         <label for="country">Country </label>
         <select name="country" id="country" required>
-          <option>Select</option>
+          <option value="null">Select</option>
           <option value="India">India</option>
           <option value="UK">UK</option>
           <option value="USA">USA</option>
@@ -37,25 +38,28 @@
           type="text"
           name="postal"
           id="postal"
+          class="invalid"
           placeholder="xxx-xxx"
+          pattern="[1-9]\d{2}-?\d{3}"
           required
         />
         <p class="addr error"></p>
+        <p class="postal error"></p>
       </fieldset>
 
       <fieldset class="password">
         <label for="password">Password </label>
-        <input type="password" name="password" id="password" required/>
+        <input type="password" name="password" class="invalid" id="password" required minlength="6" >
         <p class="password error"></p>
       </fieldset>
 
       <fieldset class="confirm-password">
         <label for="confirm-password">Confirm Password </label>
-        <input type="password" name="confirm-password" id="confirm-password" required/>
+        <input type="password" name="confirm-password" class="invalid" id="confirm-password" required/>
         <p class="confirm-password error"></p>
       </fieldset>
 
-      <button type="submit">Submit</button>
+      <button type="submit" id="submit">Submit</button>
     </form>
   </body>
 </html>
