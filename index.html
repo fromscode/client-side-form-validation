@@ -26,6 +26,7 @@
       <fieldset class="addr">
         <label for="country">Country </label>
         <select name="country" id="country" required>
+          <option>Select</option>
           <option value="India">India</option>
           <option value="UK">UK</option>
           <option value="USA">USA</option>
@@ -44,13 +45,13 @@
 
       <fieldset class="password">
         <label for="password">Password </label>
-        <input type="password" name="password" id="password" />
+        <input type="password" name="password" id="password" required/>
         <p class="password error"></p>
       </fieldset>
 
       <fieldset class="confirm-password">
         <label for="confirm-password">Confirm Password </label>
-        <input type="password" name="confirm-password" id="confirm-password" />
+        <input type="password" name="confirm-password" id="confirm-password" required/>
         <p class="confirm-password error"></p>
       </fieldset>
 
